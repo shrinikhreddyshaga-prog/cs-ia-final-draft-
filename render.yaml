@@ -1,0 +1,25 @@
+# This file lets Render auto-configure the service correctly instead of
+# relying on manually picking dropdowns in the web UI (which is what caused
+# the Ruby-vs-Python mixup earlier).
+#
+# To use it: on Render, choose "New +" -> "Blueprint", point it at this repo,
+# and Render will read this file and set everything up automatically.
+#
+# If you'd rather keep using a manually-created Web Service, you can ignore
+# this file and just set these same values by hand in the dashboard:
+#   Environment: Python 3
+#   Build Command: pip install -r requirements.txt
+#   Start Command: gunicorn app:app
+
+services:
+  - type: web
+    name: expense-tracker
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

@@ -1,0 +1,342 @@
+/* Simple, beginner-friendly styling. Arial font throughout. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Auth pages ---------- */
+.auth-box {
+    max-width: 380px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.auth-box form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.auth-box label {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.auth-box input {
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.auth-box button {
+    margin-top: 18px;
+    padding: 10px;
+    background-color: #2f6fed;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.auth-box button:hover {
+    background-color: #1e56c9;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: #2f6fed;
+    color: #fff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.btn-link {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ---------- Layout ---------- */
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 18px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 8px;
+}
+
+/* ---------- Forms ---------- */
+.tx-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-end;
+}
+
+.tx-form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tx-form input, .tx-form select {
+    margin-top: 4px;
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.tx-form button {
+    padding: 8px 16px;
+    background-color: #2f6fed;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    height: 36px;
+}
+
+.tx-form button:hover {
+    background-color: #1e56c9;
+}
+
+.summary-controls {
+    display: flex;
+    gap: 12px;
+    align-items: flex-end;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.summary-controls label {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.summary-controls input {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100px;
+}
+
+.summary-controls button {
+    padding: 8px 14px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ---------- Summary stats ---------- */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.stat {
+    background: #f8f9fb;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+}
+
+.stat span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2f6fed;
+}
+
+.stat label {
+    font-size: 12px;
+    color: #666;
+}
+
+/* ---------- Alerts / lists ---------- */
+.alert-item {
+    background: #fff4e5;
+    border-left: 4px solid #e69500;
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.suggest-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.muted {
+    color: #888;
+    font-size: 14px;
+}
+
+.error {
+    color: #c0392b;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* ---------- Table ---------- */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.filter-bar select, .filter-bar input {
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.filter-bar button {
+    padding: 7px 12px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f8f9fb;
+}
+
+td button {
+    padding: 4px 8px;
+    margin-right: 4px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background-color: #2f6fed;
+    color: #fff;
+}
+
+.delete-btn {
+    background-color: #c0392b;
+    color: #fff;
+}
+
+.income-badge {
+    color: #1a9c53;
+    font-weight: bold;
+}
+
+.expense-badge {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* ---------- Modal ---------- */
+.modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 420px;
+    width: 90%;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.modal-actions button[type="button"] {
+    background-color: #999;
+}
+
+canvas {
+    margin-top: 15px;
+}
